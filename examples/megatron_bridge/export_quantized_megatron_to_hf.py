@@ -115,6 +115,7 @@ def get_args() -> argparse.Namespace:
     add_model_args(
         parser,
         help="Original HuggingFace model (used for the model structure, tokenizer, and config).",
+        legacy_flags=("--hf_model_name_or_path",),
     )
     parser.add_argument(
         "--megatron_path",
